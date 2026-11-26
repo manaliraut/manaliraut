@@ -43,7 +43,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=manaliraut&theme=radical" height="165"/>
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manaliraut&theme=tokyonight" />
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sadakakarla&theme=tokyonight" />
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=manaliraut&theme=tokyonight" />
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=manaliraut&theme=tokyonight&utcOffset=-8" />
   </p>
 
